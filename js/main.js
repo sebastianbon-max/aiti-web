@@ -20,7 +20,7 @@ window.addEventListener('scroll', function() {
 // Ambos escriben en el mismo Google Apps Script con el campo 'tipo'.
 // ============================================================================
 var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyrZpyW8lquzUPl269RZ1SFN0lCO90fuJF01mH5w5hnE45YzGjscWypUeTiyTn6NYJxjw/exec';
-var TRIAL_DOWNLOAD_URL = 'https://github.com/sebastianbon-max/aiti-web/releases/download/v3.10.23/aiTi_Setup_v3.10.23.exe';
+var TRIAL_DOWNLOAD_URL = 'https://github.com/sebastianbon-max/aiti-web/releases/download/v3.10.30/aiTi_Setup_v3.10.30.exe';
 
 // Actualiza textos/campos visibles según el modo elegido (DEMO / DESCARGA)
 function _actualizarModoProbar() {

@@ -313,7 +313,7 @@
                             </h2>
                             <div id="s1" class="accordion-collapse collapse" data-bs-parent="#faqSeguridad">
                                 <div class="accordion-body">
-                                    Sí. aiTi es on-premise o en nube propia: tus datos nunca dependen de servidores de terceros. Las credenciales SSH se almacenan cifradas, el acceso es via HTTPS, y el sistema incluye auditoría completa de todas las acciones, bloqueo por intentos fallidos y control de sesiones activas.
+                                    Sí. aiTi es on-premise o en nube propia: tus datos nunca dependen de servidores de terceros. Las credenciales de los equipos se almacenan cifradas, el acceso es vía HTTPS, y el sistema incluye auditoría completa de todas las acciones, bloqueo por intentos fallidos y control de sesiones activas.
                                 </div>
                             </div>
                         </div>
@@ -338,6 +338,18 @@
                             <div id="s3" class="accordion-collapse collapse" data-bs-parent="#faqSeguridad">
                                 <div class="accordion-body">
                                     Sí. Toda acción crítica (crear, editar, eliminar equipos, ejecutar backups, cambios de configuración) queda registrada con usuario, fecha, hora e IP. Los logs de auditoría son consultables desde el sistema con filtros avanzados.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s4">
+                                    ¿Cómo se protegen las credenciales y los backups?
+                                </button>
+                            </h2>
+                            <div id="s4" class="accordion-collapse collapse" data-bs-parent="#faqSeguridad">
+                                <div class="accordion-body">
+                                    Las credenciales de acceso a los equipos (SSH, SNMP, WMI, dominio y correo) se guardan cifradas con un algoritmo estándar de la industria y verificación de integridad: nunca quedan en texto plano ni se muestran en pantalla. Las contraseñas de los usuarios se guardan protegidas y no pueden leerse. Las sesiones de la consola SSH/Telnet quedan registradas (usuario, equipo, horario). El backup del sistema puede cifrarse, incluye un control de integridad y se guarda en tu propio servidor; antes de cada restauración el sistema hace un backup de seguridad para poder volver atrás.
                                 </div>
                             </div>
                         </div>
